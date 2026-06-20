@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aura Mentor | Create. Inspire. Evolve.</title>
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="AI Career Mentor - A premium recommendation engine and learning timeline scheduler for experienced developers transitioning into AI Engineering, MLOps, and LLMs.">
+  <meta name="keywords" content="AI Engineer, MLOps, Career Transition, Coder to AI, LinkedIn Jobs, Naukri Jobs, Learning Timeline">
+  <!-- Fonts: Space Grotesk & Outfit -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Space+Grotesk:wght@400;600;700&display=swap" rel="stylesheet">
+  <!-- Lucide Icons CDN -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <!-- Puter.js SDK for Keyless Frontend AI -->
+  <script src="https://js.puter.com/v2/"></script>
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Premium Ambient Backlight (Nexa Blue & Silver) -->
+  <div class="ambient-glow glow-1"></div>
+  <div class="ambient-glow glow-2"></div>
+
+  <!-- Header / Navigation -->
+  <header class="nexa-header">
+    <div class="header-container">
+      <a href="#" class="brand-logo" id="nav-logo">
+        <span class="logo-txt">AURA</span><span class="logo-sub">MENTOR</span>
+      </a>
+      <span class="brand-tagline">CREATE. INSPIRE.</span>
+      <div class="header-actions">
+        <button class="icon-btn-settings" id="btn-open-settings" title="Configuration Settings">
+          <i data-lucide="settings"></i>
+        </button>
+        <span class="badge-status"><span class="pulse-dot"></span> SYSTEM ONLINE</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Container -->
+  <main class="nexa-main">
+
+    <!-- HERO SECTION -->
+    <section class="hero-section" id="hero-sec">
+      <div class="hero-content">
+        <div class="badge-premium">FUTURE-PROOF SPECIFICATION</div>
+        <h1 class="hero-title">EVOLVE FROM CODER TO <br><span class="gradient-text">AI ARCHITECT</span></h1>
+        <p class="hero-subtitle">
+          The code you write today is ready. The architecture of tomorrow is not. Configure your transition spec and unlock structured timelines, skill pathways, and live job pipelines.
+        </p>
+        <button class="nexa-btn btn-primary" id="btn-start-assess">
+          <span>CONFIGURE SPECIFICATION</span>
+          <i data-lucide="chevron-right"></i>
+        </button>
+      </div>
+      <div class="hero-visual">
+        <div class="visual-box">
+          <div class="circle-orbit"></div>
+          <div class="core-node">
+            <i data-lucide="cpu" class="node-icon"></i>
+          </div>
+          <div class="floating-spec-card card-1">
+            <span class="label">ROLE STATUS</span>
+            <span class="value">AI READY</span>
+          </div>
+          <div class="floating-spec-card card-2">
+            <span class="label">ACCELERATION</span>
+            <span class="value">+280%</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WIZARD / QUESTIONNAIRE SECTION -->
+    <section class="wizard-section hidden" id="wizard-sec">
+      <div class="wizard-container glass-panel">
+        
+        <!-- Wizard Header -->
+        <div class="wizard-header">
+          <div class="step-indicator">
+            <span class="step-num">01</span>
+            <span class="step-divider">/</span>
+            <span class="step-total">04</span>
+          </div>
+          <h2 class="wizard-title" id="wizard-step-title">Select Coding Base</h2>
+          <div class="progress-bar-container">
+            <div class="progress-bar-fill" id="wizard-progress"></div>
+          </div>
+        </div>
+
+        <!-- Wizard Step Content -->
+        <div class="wizard-body" id="wizard-body">
+          <!-- Dynamically populated steps go here -->
+        </div>
+
+        <!-- Wizard Navigation -->
+        <div class="wizard-footer">
+          <button class="nexa-btn btn-secondary hidden" id="wizard-prev-btn">
+            <i data-lucide="arrow-left"></i>
+            <span>BACK</span>
+          </button>
+          <button class="nexa-btn btn-primary" id="wizard-next-btn">
+            <span>NEXT</span>
+            <i data-lucide="arrow-right"></i>
+          </button>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- RESULTS DASHBOARD -->
+    <section class="dashboard-section hidden" id="dashboard-sec">
+      
+      <!-- Dashboard Top Summary Grid -->
+      <div class="dashboard-grid-top">
+        
+        <!-- Left: Spec Identity -->
+        <div class="glass-panel spec-id-card">
+          <div class="card-header-accent">RECOMMENDED PROFILE</div>
+          <div class="spec-id-body">
+            <div class="spec-badge" id="dash-spec-code">SPEC: AWE-SR-2026</div>
+            <h2 class="spec-role-title" id="dash-role-name">Agentic Workflow Engineer</h2>
+            <p class="spec-role-desc" id="dash-role-desc">
+              Specialized in designing autonomous multi-agent systems, local LLM orchestration, memory management, and cognitive planning chains to replace traditional application backends.
+            </p>
+            <div class="gap-analysis">
+              <h4 class="small-title">YOUR TRANSITION GAP</h4>
+              <div class="gap-bars" id="dash-gap-bars">
+                <!-- Dynamic Gap Bars -->
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Time suggestion & schedule config -->
+        <div class="glass-panel time-schedule-card">
+          <div class="card-header-accent">ACCELERATION SCHEDULE</div>
+          <div class="schedule-body">
+            <div class="time-metric-row">
+              <div class="time-metric">
+                <span class="metric-val" id="dash-total-duration">12 WEEKS</span>
+                <span class="metric-label">ESTIMATED EFFORT</span>
+              </div>
+              <div class="time-metric">
+                <span class="metric-val" id="dash-completion-date">Sep 2026</span>
+                <span class="metric-label">READY TARGET</span>
+              </div>
+            </div>
+            
+            <div class="time-allocation-chart">
+              <h4 class="small-title">WEEKLY TIME DISTRIBUTION</h4>
+              <div class="allocation-bar-wrapper">
+                <div class="alloc-fill code-fill" style="width: 40%"></div>
+                <div class="alloc-fill research-fill" style="width: 30%"></div>
+                <div class="alloc-fill design-fill" style="width: 30%"></div>
+              </div>
+              <div class="allocation-legends">
+                <span class="legend"><span class="legend-color code-color"></span> Coding (40%)</span>
+                <span class="legend"><span class="legend-color research-color"></span> Research (30%)</span>
+                <span class="legend"><span class="legend-color design-color"></span> System Design (30%)</span>
+              </div>
+            </div>
+
+            <div class="schedule-reconfig">
+              <label for="dash-hours-input" class="label-txt">ADJUST WEEKLY COMMITMENT</label>
+              <div class="hours-slider-container">
+                <input type="range" id="dash-hours-input" min="5" max="30" step="5" value="15">
+                <span class="hours-value-badge" id="dash-hours-val">15 HRS / WK</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Dashboard Timeline: Learning Milestones -->
+      <div class="glass-panel timeline-container">
+        <div class="card-header-accent">STRUCTURED TIMELINE SPECIFICATION</div>
+        <div class="timeline-wrapper">
+          <div class="timeline-line"></div>
+          <div class="timeline-phases" id="dash-timeline-phases">
+            <!-- Dynamically populated phases -->
+          </div>
+        </div>
+      </div>
+
+      <!-- Dashboard Summary Evaluation -->
+      <div class="glass-panel evaluation-container" id="evaluation-panel">
+        <div class="card-header-accent">AI TRANSITION SUMMARY EVALUATION</div>
+        <div class="evaluation-body">
+          
+          <!-- Scorecard gauges -->
+          <div class="evaluation-grid-metrics">
+            <div class="metric-gauge-card">
+              <div class="gauge-circle" id="gauge-swe" style="--val: 0%;">
+                <svg viewBox="0 0 100 100">
+                  <circle cx="50" cy="50" r="40" class="gauge-bg"></circle>
+                  <circle cx="50" cy="50" r="40" class="gauge-fill"></circle>
+                </svg>
+                <div class="gauge-center">
+                  <span class="gauge-val" id="gauge-val-swe">0%</span>
+                </div>
+              </div>
+              <span class="gauge-label">Software Design</span>
+            </div>
+            
+            <div class="metric-gauge-card">
+              <div class="gauge-circle" id="gauge-math" style="--val: 0%;">
+                <svg viewBox="0 0 100 100">
+                  <circle cx="50" cy="50" r="40" class="gauge-bg"></circle>
+                  <circle cx="50" cy="50" r="40" class="gauge-fill"></circle>
+                </svg>
+                <div class="gauge-center">
+                  <span class="gauge-val" id="gauge-val-math">0%</span>
+                </div>
+              </div>
+              <span class="gauge-label">ML Mathematics</span>
+            </div>
+
+            <div class="metric-gauge-card">
+              <div class="gauge-circle" id="gauge-arch" style="--val: 0%;">
+                <svg viewBox="0 0 100 100">
+                  <circle cx="50" cy="50" r="40" class="gauge-bg"></circle>
+                  <circle cx="50" cy="50" r="40" class="gauge-fill"></circle>
+                </svg>
+                <div class="gauge-center">
+                  <span class="gauge-val" id="gauge-val-arch">0%</span>
+                </div>
+              </div>
+              <span class="gauge-label">AI Architectures</span>
+            </div>
+
+            <div class="metric-gauge-card">
+              <div class="gauge-circle" id="gauge-ops" style="--val: 0%;">
+                <svg viewBox="0 0 100 100">
+                  <circle cx="50" cy="50" r="40" class="gauge-bg"></circle>
+                  <circle cx="50" cy="50" r="40" class="gauge-fill"></circle>
+                </svg>
+                <div class="gauge-center">
+                  <span class="gauge-val" id="gauge-val-ops">0%</span>
+                </div>
+              </div>
+              <span class="gauge-label">Ops & Infrastructure</span>
+            </div>
+          </div>
+
+          <!-- Diagnostic Columns (Strengths vs Gaps) -->
+          <div class="diagnostic-grid">
+            <div class="diagnostic-column column-strengths">
+              <h4 class="small-title" style="display: flex; align-items: center; gap: 8px;"><i data-lucide="shield-check" style="color: var(--color-success); width: 16px; height: 16px;"></i> COMPETITIVE ADVANTAGES</h4>
+              <ul class="diagnostic-list" id="eval-strengths-list">
+                <!-- Dynamically populated -->
+              </ul>
+            </div>
+            
+            <div class="diagnostic-column column-gaps">
+              <h4 class="small-title" style="display: flex; align-items: center; gap: 8px;"><i data-lucide="alert-triangle" style="color: var(--color-warning); width: 16px; height: 16px;"></i> STRATEGIC ACCELERATION GAPS</h4>
+              <ul class="diagnostic-list" id="eval-gaps-list">
+                <!-- Dynamically populated -->
+              </ul>
+            </div>
+          </div>
+
+          <!-- Transition Executive Pitch Card -->
+          <div class="executive-pitch-panel">
+            <div class="pitch-header">
+              <h4 class="small-title">AI TRANSITION EXECUTIVE PITCH</h4>
+              <button class="nexa-btn btn-secondary copy-pitch-btn" id="btn-copy-pitch" style="padding: 8px 16px; font-size: 0.75rem;">
+                <i data-lucide="copy" style="width: 14px; height: 14px;"></i>
+                <span id="copy-btn-txt">COPY PITCH</span>
+              </button>
+            </div>
+            <div class="pitch-textbox-container">
+              <div class="pitch-textbox" id="eval-pitch-text">
+                <!-- Dynamically generated pitch statement -->
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Jobs Section -->
+      <div class="dashboard-jobs-container">
+        <div class="jobs-header-row">
+          <div>
+            <div class="badge-premium">PIPELINE MATCHES</div>
+            <h2 class="section-title">ACTIVE ACQUISITIONS</h2>
+          </div>
+          
+          <!-- Platform Tabs -->
+          <div class="platform-tabs">
+            <button class="tab-btn active" data-platform="linkedin">
+              <i data-lucide="linkedin"></i>
+              <span>LINKEDIN</span>
+            </button>
+            <button class="tab-btn" data-platform="naukri">
+              <i data-lucide="briefcase"></i>
+              <span>NAUKRI</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Job Cards Stack -->
+        <div class="job-deck" id="dash-job-deck">
+          <!-- Dynamic Job Cards -->
+        </div>
+
+        <!-- Global Search Launcher -->
+        <div class="search-launcher-panel glass-panel">
+          <div class="launcher-details">
+            <h3>Ready to apply?</h3>
+            <p>Launch a live pre-filtered search query directly on target platforms containing all recommended AI technologies and credentials.</p>
+          </div>
+          <div class="launcher-actions">
+            <a href="#" target="_blank" class="nexa-btn btn-primary" id="btn-search-linkedin">
+              <i data-lucide="external-link"></i>
+              <span>LAUNCH LINKEDIN SEARCH</span>
+            </a>
+            <a href="#" target="_blank" class="nexa-btn btn-secondary" id="btn-search-naukri">
+              <i data-lucide="external-link"></i>
+              <span>LAUNCH NAUKRI SEARCH</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Reset Action -->
+      <div class="dashboard-footer-actions">
+        <button class="nexa-btn btn-secondary" id="btn-reconfigure">
+          <i data-lucide="refresh-cw"></i>
+          <span>RECONFIGURE SPECIFICATION</span>
+        </button>
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- Interactive Digital Concierge / Recruiter Chat Dialog -->
+  <div class="concierge-bubble" id="chat-bubble">
+    <i data-lucide="message-square" class="bubble-icon"></i>
+    <span class="bubble-notification">1</span>
+  </div>
+
+  <div class="chat-overlay hidden" id="chat-overlay">
+    <div class="chat-card glass-panel">
+      <div class="chat-header">
+        <div class="concierge-avatar">
+          <i data-lucide="bot"></i>
+        </div>
+        <div class="concierge-info">
+          <h3>AURA CONSULTANT</h3>
+          <span class="ai-powered-badge badge-fallback" id="chat-ai-badge">RULE-BASED</span>
+        </div>
+        <div style="display: flex; align-items: center; gap: 8px;">
+          <button class="icon-btn-settings" id="chat-settings-shortcut" title="Configure AI Key" style="padding: 6px 8px;">
+            <i data-lucide="settings" style="width: 14px; height: 14px;"></i>
+          </button>
+          <button class="close-btn" id="chat-close"><i data-lucide="x"></i></button>
+        </div>
+      </div>
+      <div class="chat-body" id="chat-body">
+        <div class="chat-msg bot">
+          <p>Welcome to Aura Mentor. Complete the specification questionnaire to configure your target career transition blueprint. I will guide you with dynamic advice based on your selection.</p>
+        </div>
+      </div>
+      <div class="chat-footer">
+        <input type="text" id="chat-input" placeholder="Ask about AI skill gaps or timelines...">
+        <button class="send-btn" id="chat-send"><i data-lucide="send"></i></button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Settings Modal Dialog -->
+  <div class="settings-overlay hidden" id="settings-modal">
+    <div class="settings-card glass-panel">
+      <div class="settings-header">
+        <h3><i data-lucide="sliders" style="width: 18px; height: 18px; color: var(--nexa-blue-bright);"></i> SPECIFICATION SETTINGS</h3>
+        <button class="close-btn" id="settings-close"><i data-lucide="x"></i></button>
+      </div>
+      <div class="settings-body">
+        <div class="settings-group">
+          <label for="gemini-key-input" class="label-txt">OPENROUTER API KEY</label>
+          <div class="input-wrapper">
+            <input type="password" id="gemini-key-input" placeholder="sk-or-v1-...">
+            <button class="eye-btn" id="btn-toggle-key-visibility"><i data-lucide="eye" style="width: 16px; height: 16px;"></i></button>
+          </div>
+          <div class="api-status-row status-inactive" id="api-status-row">
+            <span class="status-dot-small"></span>
+            <span id="api-status-text">NO KEY CONFIGURED &mdash; RULE-BASED MODE</span>
+          </div>
+          <span class="input-hint">Get a free key at <strong>openrouter.ai</strong>. Your key stays in your browser's localStorage &mdash; never sent to any external server except OpenRouter's official API.</span>
+        </div>
+      </div>
+      <div class="settings-footer">
+        <button class="nexa-btn btn-secondary" id="btn-cancel-settings" style="padding: 10px 20px; font-size: 0.8rem;">CANCEL</button>
+        <button class="nexa-btn btn-primary" id="btn-save-settings" style="padding: 10px 20px; font-size: 0.8rem;">SAVE CONFIG</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="nexa-footer">
+    <div class="footer-container">
+      <div class="footer-logo">
+        <span class="logo-txt">AURA</span><span class="logo-sub">MENTOR</span>
+      </div>
+      <div class="footer-copy">
+        &copy; 2026 AURA EXPERIENCES. ALL RIGHTS RESERVED.
+      </div>
+      <div class="footer-tag">
+        CREATE. INSPIRE.
+      </div>
+    </div>
+  </footer>
+
+  <!-- App Script -->
+  <script src="app.js"></script>
+  <script>
+    // Initialize Lucide icons on page load
+    lucide.createIcons();
+  </script>
+</body>
+</html>
