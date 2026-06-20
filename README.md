@@ -96,7 +96,17 @@ ai-career-mentor/
 | Dynamic orbit hero with floating spec cards | 4-step multi-select questionnaire | Timeline, gap analysis, evaluation gauges |
 
 ---
-
+<img src="images/start.png" alt="Screenshot" width="500">
+<img src="images/next1.png" alt="Screenshot" width="500">
+<img src="images/next2.png" alt="Screenshot" width="500">
+<img src="images/next3.png" alt="Screenshot" width="500">
+<img src="images/next4.png" alt="Screenshot" width="500">
+<img src="images/next5.png" alt="Screenshot" width="500">
+<img src="images/next6.png" alt="Screenshot" width="500">
+<img src="images/next7.png" alt="Screenshot" width="500">
+<img src="images/next8.png" alt="Screenshot" width="500">
+<img src="images/next9.png" alt="Screenshot" width="500">
+<br>
 ## 📄 License
 
 MIT License — free to use, modify, and distribute.
